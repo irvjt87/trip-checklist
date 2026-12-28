@@ -13,18 +13,18 @@
     ],
     "PA Trip": [
       {
-        "id": 1798424372937,
-        "category": "General",
-        "name": "Wedding",
-        "notes": "Dohner Mennonite Church — 2767 Cedar Run Rd, Lebanon, PA 17046 10:00",
-        "completed": false,
-        "priority": 1
-      },
-      {
         "id": 1798424507831,
         "category": "General",
         "name": "Avis Transit Rental",
         "notes": "4122 Mexico Rd , (at Jungermann Rd) Saint Peters, MO",
+        "completed": false,
+        "priority": 1
+      },
+      {
+        "id": 1798424372937,
+        "category": "General",
+        "name": "Wedding",
+        "notes": "Dohner Mennonite Church — 2767 Cedar Run Rd, Lebanon, PA 17046 10:00",
         "completed": false,
         "priority": 2
       },
@@ -35,6 +35,14 @@
         "notes": "Swatara — 10 Camp Swatara Rd, Myerstown, PA 17067",
         "completed": false,
         "priority": 3
+      },
+      {
+        "id": 1798424637334,
+        "category": "General",
+        "name": "Hotel Option 1",
+        "notes": "North side; Greenfield, IN (Exit 104 / N State St",
+        "completed": false,
+        "priority": 4
       }
     ]
   }
