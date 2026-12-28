@@ -43,6 +43,14 @@
         "notes": "North side; Greenfield, IN (Exit 104 / N State St",
         "completed": false,
         "priority": 4
+      },
+      {
+        "id": 1798424692205,
+        "category": "General",
+        "name": "Hotel Option 2",
+        "notes": "East side ONLY; Richmond, IN (Exit 156A / US-40)",
+        "completed": false,
+        "priority": 5
       }
     ]
   }
