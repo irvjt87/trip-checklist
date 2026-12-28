@@ -21,18 +21,18 @@
         "priority": 1
       },
       {
-        "id": 1798424424391,
-        "category": "General",
-        "name": "Reception",
-        "notes": "Swatara — 10 Camp Swatara Rd, Myerstown, PA 17067",
-        "completed": false,
-        "priority": 2
-      },
-      {
         "id": 1798424507831,
         "category": "General",
         "name": "Avis Transit Rental",
         "notes": "4122 Mexico Rd , (at Jungermann Rd) Saint Peters, MO",
+        "completed": false,
+        "priority": 2
+      },
+      {
+        "id": 1798424424391,
+        "category": "General",
+        "name": "Reception",
+        "notes": "Swatara — 10 Camp Swatara Rd, Myerstown, PA 17067",
         "completed": false,
         "priority": 3
       }
