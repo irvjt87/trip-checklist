@@ -51,6 +51,14 @@
         "notes": "East side ONLY; Richmond, IN (Exit 156A / US-40)",
         "completed": false,
         "priority": 5
+      },
+      {
+        "id": 1798424752952,
+        "category": "General",
+        "name": "Hotel Option 3",
+        "notes": "Dayton, OH Area — Use Huber Heights (Exit 38/29 / Old Troy Pike)",
+        "completed": false,
+        "priority": 6
       }
     ]
   }
