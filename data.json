@@ -59,6 +59,14 @@
         "notes": "Dayton, OH Area — Use Huber Heights (Exit 38/29 / Old Troy Pike)",
         "completed": false,
         "priority": 6
+      },
+      {
+        "id": 1798424791338,
+        "category": "General",
+        "name": "Hotel Option 4",
+        "notes": "Backup if delayed — Terre Haute, IN (Exit 7 / US-41)",
+        "completed": false,
+        "priority": 7
       }
     ]
   }
